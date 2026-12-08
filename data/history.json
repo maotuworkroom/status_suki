@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-07T16:08:50.272Z",
+  "lastUpdate": "2026-12-08T05:01:25.309Z",
   "incidents": [
     {
       "site": "Database",
@@ -19,24 +19,6 @@
     }
   ],
   "daily": {
-    "2026-09-08": {
-      "sites": {
-        "Database": {
-          "checks": 7,
-          "upChecks": 7,
-          "totalResponseTime": 1173,
-          "downChecks": 0,
-          "avgResponseTime": 168
-        },
-        "CommentSys": {
-          "checks": 7,
-          "upChecks": 7,
-          "totalResponseTime": 1179,
-          "downChecks": 0,
-          "avgResponseTime": 168
-        }
-      }
-    },
     "2026-09-09": {
       "sites": {
         "Database": {
@@ -1656,43 +1638,45 @@
           "avgResponseTime": 123
         }
       }
+    },
+    "2026-12-08": {
+      "sites": {
+        "Database": {
+          "checks": 1,
+          "upChecks": 1,
+          "totalResponseTime": 174,
+          "downChecks": 0,
+          "avgResponseTime": 174
+        },
+        "CommentSys": {
+          "checks": 1,
+          "upChecks": 1,
+          "totalResponseTime": 178,
+          "downChecks": 0,
+          "avgResponseTime": 178
+        }
+      }
     }
   },
   "responseTimeHistory": {
     "Database": [
       {
-        "time": "2026-12-06T17:14:58.949Z",
-        "value": 248
-      },
-      {
-        "time": "2026-12-06T23:27:14.923Z",
-        "value": 142
-      },
-      {
-        "time": "2026-12-07T04:30:32.966Z",
-        "value": 82
-      },
-      {
         "time": "2026-12-07T16:08:50.272Z",
         "value": 125
+      },
+      {
+        "time": "2026-12-08T05:01:25.309Z",
+        "value": 174
       }
     ],
     "CommentSys": [
       {
-        "time": "2026-12-06T17:14:58.949Z",
-        "value": 214
-      },
-      {
-        "time": "2026-12-06T23:27:14.923Z",
-        "value": 173
-      },
-      {
-        "time": "2026-12-07T04:30:32.966Z",
-        "value": 78
-      },
-      {
         "time": "2026-12-07T16:08:50.272Z",
         "value": 168
+      },
+      {
+        "time": "2026-12-08T05:01:25.309Z",
+        "value": 178
       }
     ]
   }
