@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-10T21:07:44.444Z",
+  "lastUpdate": "2026-12-11T10:54:09.362Z",
   "globalStatus": "operational",
   "groups": [
     {
@@ -11,9 +11,9 @@
           "name": "Database",
           "url": "https://sukicdn.suki.ing/pic/data/866/images/428735.jpg?cdn=3",
           "status": "up",
-          "responseTime": 334,
+          "responseTime": 115,
           "sslDaysLeft": 48,
-          "lastCheck": "2026-12-10T21:07:44.859Z",
+          "lastCheck": "2026-12-11T10:54:09.505Z",
           "error": "",
           "httpStatus": 302,
           "uptime": 100
@@ -22,9 +22,9 @@
           "name": "CommentSys",
           "url": "https://giscus.app/zh-CN",
           "status": "up",
-          "responseTime": 95,
-          "sslDaysLeft": 83,
-          "lastCheck": "2026-12-10T21:07:45.016Z",
+          "responseTime": 156,
+          "sslDaysLeft": 82,
+          "lastCheck": "2026-12-11T10:54:09.785Z",
           "error": "",
           "httpStatus": 200,
           "uptime": 100
