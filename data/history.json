@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-31T01:57:57.657Z",
+  "lastUpdate": "2026-12-31T09:14:32.435Z",
   "incidents": [
     {
       "site": "Database",
@@ -1642,28 +1642,24 @@
     "2026-12-31": {
       "sites": {
         "Database": {
-          "checks": 1,
-          "upChecks": 1,
-          "totalResponseTime": 116,
+          "checks": 2,
+          "upChecks": 2,
+          "totalResponseTime": 333,
           "downChecks": 0,
-          "avgResponseTime": 116
+          "avgResponseTime": 167
         },
         "CommentSys": {
-          "checks": 1,
-          "upChecks": 1,
-          "totalResponseTime": 92,
+          "checks": 2,
+          "upChecks": 2,
+          "totalResponseTime": 261,
           "downChecks": 0,
-          "avgResponseTime": 92
+          "avgResponseTime": 131
         }
       }
     }
   },
   "responseTimeHistory": {
     "Database": [
-      {
-        "time": "2026-12-30T07:26:42.520Z",
-        "value": 167
-      },
       {
         "time": "2026-12-30T15:29:39.123Z",
         "value": 140
@@ -1675,13 +1671,13 @@
       {
         "time": "2026-12-31T01:57:57.657Z",
         "value": 116
+      },
+      {
+        "time": "2026-12-31T09:14:32.435Z",
+        "value": 217
       }
     ],
     "CommentSys": [
-      {
-        "time": "2026-12-30T07:26:42.520Z",
-        "value": 91
-      },
       {
         "time": "2026-12-30T15:29:39.123Z",
         "value": 181
@@ -1693,6 +1689,10 @@
       {
         "time": "2026-12-31T01:57:57.657Z",
         "value": 92
+      },
+      {
+        "time": "2026-12-31T09:14:32.435Z",
+        "value": 169
       }
     ]
   }
